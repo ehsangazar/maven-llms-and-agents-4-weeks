@@ -6,7 +6,7 @@ merges two from the six-week cohort.
 
 | # | Folder | What it is |
 |---|--------|-----------|
-| S7 | [`s07-trajectory-evals`](s07-trajectory-evals) | Grading the path, not just the answer |
+| S7 | [`s07-trajectory-evals`](s07-trajectory-evals) | What to grade (`real-world`), who grades it (`judge`), when it blocks a release (`suite`) |
 | S7 | [`s07-harness-tracing`](s07-harness-tracing) | Tracing, dashboards, prompt versioning, the runbook |
 | S8 | [`s08-capstone-clinic`](s08-capstone-clinic) | The end-to-end design, pulled together |
 | S8 | [`s08-design-review`](s08-design-review) | Presenting and defending it |
