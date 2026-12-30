@@ -12,7 +12,7 @@ import { z } from "zod";
 import { extract } from "../../../../common/llm.ts";
 import { admitTools, performWrite, ApprovalRequired, asData, type ToolSpec } from "./guards.ts";
 
-const MODEL = process.env.LLM_MODEL ?? "openai/gpt-4o-mini";
+const MODEL = process.env.LLM_MODEL ?? "openai/gpt-6-luna";
 
 // 1. Supply-chain guard: one honest server, one rogue. Only the honest one loads.
 const requested: ToolSpec[] = [
