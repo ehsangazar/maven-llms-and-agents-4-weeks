@@ -11,7 +11,7 @@ import { z } from "zod";
 import { extract } from "../../../../common/llm.ts";
 import { runAgent, type Policy, type Tools } from "./agent.ts";
 
-const MODEL = process.env.LLM_MODEL ?? "openai/gpt-4o-mini";
+const MODEL = process.env.LLM_MODEL ?? "openai/gpt-6-luna";
 
 const PLANS: Record<string, string> = { "ada@example.com": "Pro ($49/mo), renews 2026-08-01" };
 const tools: Tools = {
